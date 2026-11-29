@@ -1,6 +1,6 @@
 {
   "result": {
-    "snapshot_timestamp": 1795993788.768507,
+    "snapshot_timestamp": 1795994090.093037,
     "stats": [
       {
         "player": "OCL - SERJAO",
@@ -16,7 +16,7 @@
         "nb_vote_started": 0,
         "nb_voted_yes": 0,
         "nb_voted_no": 0,
-        "time_seconds": 1861,
+        "time_seconds": 2163,
         "last_spawn": "2026-11-29T22:38:47+00:00",
         "kills_per_minute": 0.0,
         "deaths_per_minute": 0.0,
@@ -24,9 +24,9 @@
         "longest_life_secs": 0,
         "shortest_life_secs": 0,
         "combat": 0,
-        "offense": 140,
+        "offense": 240,
         "defense": 420,
-        "support": 1030,
+        "support": 1140,
         "most_killed": {},
         "death_by": {},
         "weapons": {},

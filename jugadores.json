@@ -1,11 +1,6 @@
 {
   "servidor": "LAT - Hell Let Loose",
-  "actualizado": "2026-11-29T23:40:02.006674+00:00",
-  "jugadores_conectados": [
-    {
-      "nombre": "OCL - SERJAO",
-      "plataforma": "xbl"
-    }
-  ],
-  "total": 1
+  "actualizado": "2026-11-29T23:45:02.182991+00:00",
+  "jugadores_conectados": [],
+  "total": 0
 }

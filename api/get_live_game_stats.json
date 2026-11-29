@@ -1,6 +1,6 @@
 {
   "result": {
-    "snapshot_timestamp": 1795974597.375993,
+    "snapshot_timestamp": 1795974898.890223,
     "stats": [
       {
         "player": "CaptainCleach",
@@ -16,7 +16,7 @@
         "nb_vote_started": 0,
         "nb_voted_yes": 0,
         "nb_voted_no": 0,
-        "time_seconds": 4059,
+        "time_seconds": 4360,
         "last_spawn": "2026-11-29T16:42:18+00:00",
         "kills_per_minute": 0.0,
         "deaths_per_minute": 0.0,
@@ -25,7 +25,7 @@
         "shortest_life_secs": 0,
         "combat": 0,
         "offense": 0,
-        "defense": 1340,
+        "defense": 1440,
         "support": 10,
         "most_killed": {},
         "death_by": {},

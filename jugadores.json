@@ -1,15 +1,11 @@
 {
   "servidor": "LAT - Hell Let Loose",
-  "actualizado": "2026-11-29T17:20:01.504707+00:00",
+  "actualizado": "2026-11-29T17:25:01.808850+00:00",
   "jugadores_conectados": [
     {
       "nombre": "CaptainCleach",
       "plataforma": "psn"
-    },
-    {
-      "nombre": "barba_sabia5",
-      "plataforma": "psn"
     }
   ],
-  "total": 2
+  "total": 1
 }

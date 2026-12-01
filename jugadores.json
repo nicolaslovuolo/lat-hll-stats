@@ -1,11 +1,6 @@
 {
   "servidor": "LAT - Hell Let Loose",
-  "actualizado": "2026-12-01T21:15:01.667563+00:00",
-  "jugadores_conectados": [
-    {
-      "nombre": "Mon-tes-1",
-      "plataforma": "psn"
-    }
-  ],
-  "total": 1
+  "actualizado": "2026-12-01T21:20:01.805359+00:00",
+  "jugadores_conectados": [],
+  "total": 0
 }

@@ -1,15 +1,6 @@
 {
   "servidor": "LAT - Hell Let Loose",
-  "actualizado": "2026-12-01T23:10:02.204973+00:00",
-  "jugadores_conectados": [
-    {
-      "nombre": "BikeredBrain4",
-      "plataforma": "psn"
-    },
-    {
-      "nombre": "BikeredBrain",
-      "plataforma": "psn"
-    }
-  ],
-  "total": 2
+  "actualizado": "2026-12-01T23:15:01.448323+00:00",
+  "jugadores_conectados": [],
+  "total": 0
 }

@@ -1,6 +1,6 @@
 {
   "result": {
-    "snapshot_timestamp": 1796288399.946273,
+    "snapshot_timestamp": 1796288686.307752,
     "stats": [
       {
         "player": "bruno_camelier",
@@ -16,7 +16,7 @@
         "nb_vote_started": 0,
         "nb_voted_yes": 0,
         "nb_voted_no": 0,
-        "time_seconds": 865,
+        "time_seconds": 1152,
         "last_spawn": "2026-12-03T08:45:34+00:00",
         "kills_per_minute": 0.0,
         "deaths_per_minute": 0.0,
@@ -25,7 +25,7 @@
         "shortest_life_secs": 0,
         "combat": 0,
         "offense": 0,
-        "defense": 240,
+        "defense": 340,
         "support": 0,
         "most_killed": {},
         "death_by": {},

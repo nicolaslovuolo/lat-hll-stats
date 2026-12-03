@@ -1,6 +1,6 @@
 {
   "result": {
-    "snapshot_timestamp": 1796322588.340067,
+    "snapshot_timestamp": 1796322889.922496,
     "stats": [
       {
         "player": "Jones_br1989",
@@ -16,7 +16,7 @@
         "nb_vote_started": 0,
         "nb_voted_yes": 0,
         "nb_voted_no": 0,
-        "time_seconds": 461,
+        "time_seconds": 762,
         "last_spawn": "2026-12-03T18:22:07+00:00",
         "kills_per_minute": 0.0,
         "deaths_per_minute": 0.0,
@@ -24,8 +24,8 @@
         "longest_life_secs": 0,
         "shortest_life_secs": 0,
         "combat": 0,
-        "offense": 0,
-        "defense": 120,
+        "offense": 20,
+        "defense": 160,
         "support": 0,
         "most_killed": {},
         "death_by": {},

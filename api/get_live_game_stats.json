@@ -1,6 +1,6 @@
 {
   "result": {
-    "snapshot_timestamp": 1796345993.919776,
+    "snapshot_timestamp": 1796346295.346035,
     "stats": [
       {
         "player": "DANO -sVs-",
@@ -16,7 +16,7 @@
         "nb_vote_started": 0,
         "nb_voted_yes": 0,
         "nb_voted_no": 0,
-        "time_seconds": 265,
+        "time_seconds": 567,
         "last_spawn": "2026-12-04T00:55:28+00:00",
         "kills_per_minute": 0.0,
         "deaths_per_minute": 0.0,
@@ -26,7 +26,7 @@
         "combat": 0,
         "offense": 0,
         "defense": 40,
-        "support": 90,
+        "support": 100,
         "most_killed": {},
         "death_by": {},
         "weapons": {},

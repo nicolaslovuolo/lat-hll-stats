@@ -1,6 +1,6 @@
 {
   "result": {
-    "snapshot_timestamp": 1796787590.718805,
+    "snapshot_timestamp": 1796787892.01648,
     "stats": [
       {
         "player": "Dblaster_07",
@@ -16,7 +16,7 @@
         "nb_vote_started": 0,
         "nb_voted_yes": 0,
         "nb_voted_no": 0,
-        "time_seconds": 61,
+        "time_seconds": 363,
         "last_spawn": "2026-12-09T03:38:49+00:00",
         "kills_per_minute": 0.0,
         "deaths_per_minute": 0.0,
@@ -25,19 +25,19 @@
         "shortest_life_secs": 0,
         "combat": 0,
         "offense": 0,
-        "defense": 0,
+        "defense": 100,
         "support": 0,
         "most_killed": {},
         "death_by": {},
         "weapons": {},
         "death_by_weapons": {},
-        "team": null,
+        "team": "axis",
         "level": 1,
         "vehicles_destroyed": 0,
         "vehicle_kills": 0,
         "kills_and_assists": 0,
         "deaths_and_redeploys": 0,
-        "faction": null,
+        "faction": "ger",
         "status": "online"
       }
     ],

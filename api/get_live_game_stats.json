@@ -1,6 +1,6 @@
 {
   "result": {
-    "snapshot_timestamp": 1796939994.923257,
+    "snapshot_timestamp": 1796940296.265543,
     "stats": [
       {
         "player": "JohnEnzoJulia",
@@ -16,7 +16,7 @@
         "nb_vote_started": 0,
         "nb_voted_yes": 0,
         "nb_voted_no": 0,
-        "time_seconds": 150,
+        "time_seconds": 452,
         "last_spawn": "2026-12-10T21:57:24+00:00",
         "kills_per_minute": 0.0,
         "deaths_per_minute": 0.0,
@@ -25,7 +25,7 @@
         "shortest_life_secs": 0,
         "combat": 0,
         "offense": 0,
-        "defense": 20,
+        "defense": 120,
         "support": 0,
         "most_killed": {},
         "death_by": {},
@@ -36,7 +36,7 @@
         "vehicles_destroyed": 0,
         "vehicle_kills": 0,
         "kills_and_assists": 0,
-        "deaths_and_redeploys": 0,
+        "deaths_and_redeploys": 1,
         "faction": "rus",
         "status": "online"
       }

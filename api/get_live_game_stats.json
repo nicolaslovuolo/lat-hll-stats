@@ -1,6 +1,6 @@
 {
   "result": {
-    "snapshot_timestamp": 1796894997.613839,
+    "snapshot_timestamp": 1796895298.877081,
     "stats": [
       {
         "player": "tedd13om",
@@ -16,7 +16,7 @@
         "nb_vote_started": 0,
         "nb_voted_yes": 0,
         "nb_voted_no": 0,
-        "time_seconds": 270,
+        "time_seconds": 571,
         "last_spawn": "2026-12-10T09:25:27+00:00",
         "kills_per_minute": 0.0,
         "deaths_per_minute": 0.0,
@@ -24,9 +24,9 @@
         "longest_life_secs": 0,
         "shortest_life_secs": 0,
         "combat": 0,
-        "offense": 0,
-        "defense": 80,
-        "support": 10,
+        "offense": 20,
+        "defense": 100,
+        "support": 30,
         "most_killed": {},
         "death_by": {},
         "weapons": {},

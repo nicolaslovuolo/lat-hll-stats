@@ -1,11 +1,6 @@
 {
   "servidor": "LAT - Hell Let Loose",
-  "actualizado": "2026-12-12T23:50:01.845161+00:00",
-  "jugadores_conectados": [
-    {
-      "nombre": "OCL - Remhard",
-      "plataforma": "psn"
-    }
-  ],
-  "total": 1
+  "actualizado": "2026-12-12T23:55:02.016554+00:00",
+  "jugadores_conectados": [],
+  "total": 0
 }

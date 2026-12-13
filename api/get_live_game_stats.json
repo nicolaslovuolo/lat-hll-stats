@@ -1,6 +1,6 @@
 {
   "result": {
-    "snapshot_timestamp": 1797136494.122073,
+    "snapshot_timestamp": 1797136795.416313,
     "stats": [
       {
         "player": "nachx40",
@@ -16,7 +16,7 @@
         "nb_vote_started": 0,
         "nb_voted_yes": 0,
         "nb_voted_no": 0,
-        "time_seconds": 262,
+        "time_seconds": 563,
         "last_spawn": "2026-12-13T04:30:32+00:00",
         "kills_per_minute": 0.0,
         "deaths_per_minute": 0.0,
@@ -24,8 +24,8 @@
         "longest_life_secs": 0,
         "shortest_life_secs": 0,
         "combat": 0,
-        "offense": 0,
-        "defense": 60,
+        "offense": 20,
+        "defense": 100,
         "support": 0,
         "most_killed": {},
         "death_by": {},

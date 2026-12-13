@@ -1,6 +1,6 @@
 {
   "result": {
-    "snapshot_timestamp": 1797169499.803504,
+    "snapshot_timestamp": 1797169801.437285,
     "stats": [
       {
         "player": "SOH-Luca",
@@ -16,7 +16,7 @@
         "nb_vote_started": 0,
         "nb_voted_yes": 0,
         "nb_voted_no": 0,
-        "time_seconds": 3252,
+        "time_seconds": 3554,
         "last_spawn": "2026-12-13T12:50:47+00:00",
         "kills_per_minute": 0.0,
         "deaths_per_minute": 0.0,
@@ -25,8 +25,8 @@
         "shortest_life_secs": 0,
         "combat": 810,
         "offense": 0,
-        "defense": 1040,
-        "support": 655,
+        "defense": 1140,
+        "support": 685,
         "most_killed": {},
         "death_by": {},
         "weapons": {},

@@ -1,6 +1,6 @@
 {
   "result": {
-    "snapshot_timestamp": 1797195893.573296,
+    "snapshot_timestamp": 1797196195.083148,
     "stats": [
       {
         "player": "Amaro",
@@ -16,7 +16,7 @@
         "nb_vote_started": 0,
         "nb_voted_yes": 0,
         "nb_voted_no": 0,
-        "time_seconds": 1660,
+        "time_seconds": 1962,
         "last_spawn": "2026-12-13T20:37:13+00:00",
         "kills_per_minute": 0.0,
         "deaths_per_minute": 0.0,
@@ -25,7 +25,7 @@
         "shortest_life_secs": 0,
         "combat": 0,
         "offense": 0,
-        "defense": 520,
+        "defense": 620,
         "support": 0,
         "most_killed": {},
         "death_by": {},

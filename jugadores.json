@@ -1,6 +1,11 @@
 {
   "servidor": "LAT - Hell Let Loose",
-  "actualizado": "2026-12-14T06:45:01.950165+00:00",
-  "jugadores_conectados": [],
-  "total": 0
+  "actualizado": "2026-12-14T06:50:02.232232+00:00",
+  "jugadores_conectados": [
+    {
+      "nombre": "Zukis_leiva",
+      "plataforma": null
+    }
+  ],
+  "total": 1
 }

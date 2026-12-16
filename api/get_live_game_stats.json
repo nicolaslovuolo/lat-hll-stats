@@ -1,6 +1,6 @@
 {
   "result": {
-    "snapshot_timestamp": 1797434095.337068,
+    "snapshot_timestamp": 1797434391.171321,
     "stats": [
       {
         "player": "Isaac27_Jaque",
@@ -16,15 +16,15 @@
         "nb_vote_started": 0,
         "nb_voted_yes": 0,
         "nb_voted_no": 0,
-        "time_seconds": 1602,
+        "time_seconds": 1776,
         "last_spawn": "2026-12-16T14:48:13+00:00",
         "kills_per_minute": 0.0,
         "deaths_per_minute": 0.0,
         "kill_death_ratio": 0.0,
-        "longest_life_secs": 0,
+        "longest_life_secs": 1776,
         "shortest_life_secs": 0,
         "combat": 0,
-        "offense": 280,
+        "offense": 320,
         "defense": 220,
         "support": 0,
         "most_killed": {},

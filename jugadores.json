@@ -1,6 +1,11 @@
 {
   "servidor": "LAT - Hell Let Loose",
-  "actualizado": "2026-12-19T01:20:01.358859+00:00",
-  "jugadores_conectados": [],
-  "total": 0
+  "actualizado": "2026-12-19T01:25:01.463424+00:00",
+  "jugadores_conectados": [
+    {
+      "nombre": "topera2024",
+      "plataforma": "xbl"
+    }
+  ],
+  "total": 1
 }

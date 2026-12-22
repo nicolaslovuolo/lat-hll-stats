@@ -1,6 +1,11 @@
 {
   "servidor": "LAT - Hell Let Loose",
-  "actualizado": "2026-12-22T02:45:01.661186+00:00",
-  "jugadores_conectados": [],
-  "total": 0
+  "actualizado": "2026-12-22T02:50:01.789428+00:00",
+  "jugadores_conectados": [
+    {
+      "nombre": "loteria_furtivo",
+      "plataforma": "psn"
+    }
+  ],
+  "total": 1
 }

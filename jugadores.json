@@ -1,7 +1,11 @@
 {
   "servidor": "LAT - Hell Let Loose",
-  "actualizado": "2026-12-26T23:25:02.151894+00:00",
+  "actualizado": "2026-12-26T23:30:01.443267+00:00",
   "jugadores_conectados": [
+    {
+      "nombre": "julio_silvaalve",
+      "plataforma": "psn"
+    },
     {
       "nombre": "117PzYiKyBlueJR",
       "plataforma": "xbl"
@@ -35,5 +39,5 @@
       "plataforma": "psn"
     }
   ],
-  "total": 8
+  "total": 9
 }

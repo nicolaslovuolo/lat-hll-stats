@@ -1,13 +1,21 @@
 {
   "servidor": "LAT - Hell Let Loose",
-  "actualizado": "2026-12-26T23:50:02.132988+00:00",
+  "actualizado": "2026-12-26T23:55:01.534230+00:00",
   "jugadores_conectados": [
     {
       "nombre": "117Pz-Wittmann",
       "plataforma": "psn"
     },
     {
+      "nombre": "3LPZ - MATI63",
+      "plataforma": "xbl"
+    },
+    {
       "nombre": "117Pz-M4R1N ",
+      "plataforma": "psn"
+    },
+    {
+      "nombre": "CantaGalo191",
       "plataforma": "psn"
     },
     {
@@ -47,13 +55,9 @@
       "plataforma": "psn"
     },
     {
-      "nombre": "ThFerraZ777",
-      "plataforma": "psn"
-    },
-    {
       "nombre": "Emersontfm",
       "plataforma": "psn"
     }
   ],
-  "total": 13
+  "total": 14
 }

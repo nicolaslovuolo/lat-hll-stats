@@ -1,6 +1,6 @@
 {
   "servidor": "LAT - Hell Let Loose",
-  "actualizado": "2026-12-26T23:35:01.740546+00:00",
+  "actualizado": "2026-12-26T23:40:02.140872+00:00",
   "jugadores_conectados": [
     {
       "nombre": "julio_silvaalve",
@@ -12,6 +12,10 @@
     },
     {
       "nombre": "Micky_604",
+      "plataforma": "psn"
+    },
+    {
+      "nombre": "alan_jaburiup",
       "plataforma": "psn"
     },
     {
@@ -31,9 +35,21 @@
       "plataforma": "psn"
     },
     {
+      "nombre": "117Pz-JoseCulun",
+      "plataforma": "psn"
+    },
+    {
+      "nombre": "Mafia2tempos",
+      "plataforma": "xbl"
+    },
+    {
+      "nombre": "Rdgarcia66",
+      "plataforma": "psn"
+    },
+    {
       "nombre": "117Pz-M4R1N ",
       "plataforma": "psn"
     }
   ],
-  "total": 8
+  "total": 12
 }

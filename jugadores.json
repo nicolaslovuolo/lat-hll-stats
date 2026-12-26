@@ -1,6 +1,23 @@
 {
   "servidor": "LAT - Hell Let Loose",
-  "actualizado": "2026-12-26T23:00:01.631377+00:00",
-  "jugadores_conectados": [],
-  "total": 0
+  "actualizado": "2026-12-26T23:05:01.922929+00:00",
+  "jugadores_conectados": [
+    {
+      "nombre": "117Pz-Wittmann",
+      "plataforma": "psn"
+    },
+    {
+      "nombre": "117Pz-TadeoJGM",
+      "plataforma": "xbl"
+    },
+    {
+      "nombre": "117Pz-Manuel14",
+      "plataforma": "psn"
+    },
+    {
+      "nombre": "117Pz-Mojarraz",
+      "plataforma": "xbl"
+    }
+  ],
+  "total": 4
 }

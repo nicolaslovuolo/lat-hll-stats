@@ -1,6 +1,6 @@
 {
   "servidor": "LAT - Hell Let Loose",
-  "actualizado": "2026-12-27T00:05:01.503230+00:00",
+  "actualizado": "2026-12-27T00:10:01.830188+00:00",
   "jugadores_conectados": [
     {
       "nombre": "117Pz-Wittmann",
@@ -24,10 +24,6 @@
     },
     {
       "nombre": "Floppyturkey90",
-      "plataforma": "psn"
-    },
-    {
-      "nombre": "117Pz-Manuel14",
       "plataforma": "psn"
     },
     {
@@ -55,5 +51,5 @@
       "plataforma": "psn"
     }
   ],
-  "total": 13
+  "total": 12
 }

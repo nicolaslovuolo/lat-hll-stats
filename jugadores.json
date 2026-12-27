@@ -1,6 +1,6 @@
 {
   "servidor": "LAT - Hell Let Loose",
-  "actualizado": "2026-12-27T00:00:02.059247+00:00",
+  "actualizado": "2026-12-27T00:05:01.503230+00:00",
   "jugadores_conectados": [
     {
       "nombre": "117Pz-Wittmann",
@@ -53,11 +53,7 @@
     {
       "nombre": "alan_jaburiup",
       "plataforma": "psn"
-    },
-    {
-      "nombre": "Emersontfm",
-      "plataforma": "psn"
     }
   ],
-  "total": 14
+  "total": 13
 }

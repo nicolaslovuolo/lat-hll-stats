@@ -1,55 +1,11 @@
 {
   "servidor": "LAT - Hell Let Loose",
-  "actualizado": "2026-12-27T00:10:01.830188+00:00",
+  "actualizado": "2026-12-27T00:15:02.094476+00:00",
   "jugadores_conectados": [
-    {
-      "nombre": "117Pz-Wittmann",
-      "plataforma": "psn"
-    },
-    {
-      "nombre": "3LPZ - MATI63",
-      "plataforma": "xbl"
-    },
-    {
-      "nombre": "117Pz-M4R1N ",
-      "plataforma": "psn"
-    },
-    {
-      "nombre": "CantaGalo191",
-      "plataforma": "psn"
-    },
-    {
-      "nombre": "117Pz-TadeoJGM",
-      "plataforma": "xbl"
-    },
-    {
-      "nombre": "Floppyturkey90",
-      "plataforma": "psn"
-    },
-    {
-      "nombre": "117Pz-JoseCulun",
-      "plataforma": "psn"
-    },
-    {
-      "nombre": "Mafia2tempos",
-      "plataforma": "xbl"
-    },
     {
       "nombre": "Rdgarcia66",
       "plataforma": "psn"
-    },
-    {
-      "nombre": "julio_silvaalve",
-      "plataforma": "psn"
-    },
-    {
-      "nombre": "117PzYiKyBlueJR",
-      "plataforma": "xbl"
-    },
-    {
-      "nombre": "alan_jaburiup",
-      "plataforma": "psn"
     }
   ],
-  "total": 12
+  "total": 1
 }
